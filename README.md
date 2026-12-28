@@ -44,7 +44,7 @@ Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications
 
 ## Projets réalisés en équipe
 
-### WIB-New
+### WIB-New · SENDBID
 
 | Projet | Aperçu |
 |:--|:--|
@@ -52,40 +52,45 @@ Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications
 | 🚗 **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** | Plateforme web et mobile de réservation de véhicules avec chauffeur. |
 | 🗄️ **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** | Service de stockage de fichiers pour applications, avec gestion des accès et des espaces clients. |
 
-### World International Business
+### World-International-Business
 
 | Projet | Aperçu |
 |:--|:--|
 | 🧠 **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** | Service de traitement du langage qui rapproche des profils de candidats et des offres d’emploi. |
 | ✉️ **[MailHub](https://github.com/World-International-Business/otp-email-service)** | Service d’envoi de codes de vérification et de courriels transactionnels. |
 
+### Autres organisations
+
+- **[IroKoSys](https://github.com/IroKoSys)** — cofondée et dédiée à la création de solutions numériques pour le Cameroun.
+- **[Soma-ERP](https://github.com/Soma-ERP)** — participation à des projets de l’organisation.
+
 > Les projets d’organisation sont des réalisations collectives. Les dépôts privés ne sont pas publiés sur ce profil.
 
 ## Statistiques des dépôts consultables
 
-| Dépôts consultés | Publics | Privés | Organisations repérées |
-|:--:|:--:|:--:|:--:|
-| **34** | **20** | **14** | **2** · **9 dépôts** |
+| Dépôts consultés | Publics | Privés personnels | Organisations auxquelles je participe | Dépôts d’organisation visibles ici |
+|:--:|:--:|:--:|:--:|:--:|
+| **34** | **20** | **14** | **4** | **9** · dans **2** organisations |
 
-Les chiffres ci-dessous correspondent aux dépôts accessibles lors de la mise à jour. Ils ne représentent pas nécessairement toutes les organisations auxquelles je participe.
+Les graphiques décrivent uniquement les dépôts accessibles lors de cette vérification ; ils ne comptent pas tous les projets auxquels je contribue. Une valeur nulle signifie qu’aucun dépôt de cette organisation n’était visible dans cette session, et non qu’elle n’a pas de projets.
 
-### Visibilité des dépôts
+### Visibilité des dépôts consultés
 
 ```mermaid
 pie showData
-    title Dépôts publics et privés
+    title Dépôts accessibles — personnels et organisations
     "Publics" : 20
-    "Privés" : 14
+    "Privés personnels" : 14
 ```
 
-### Dépôts par organisation
+### Organisations et dépôts visibles dans cette session
 
 ```mermaid
 xychart-beta
-    title "Dépôts d’organisation consultables"
-    x-axis ["WIB-New", "World International Business"]
-    y-axis "Nombre de dépôts" 0 --> 6
-    bar [6, 3]
+    title "Dépôts d’organisation visibles (pas le nombre de projets réalisés)"
+    x-axis ["Soma-ERP", "IroKoSys", "World International", "WIB-New / SENDBID"]
+    y-axis "Dépôts visibles" 0 --> 6
+    bar [0, 0, 3, 6]
 ```
 
 ## Contact
