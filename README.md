@@ -2,74 +2,74 @@
 
 # Franck TCHOUTA
 
-### Cofondateur d’IroKoSys · Développeur web et mobile
+### Co-founder at IroKoSys · Web & Mobile Developer
 
-**Des applications utiles. Des services fiables. De l’idée à la mise en production.**
+**Building useful products. Reliable services. From idea to production.**
 
-Douala, Cameroun
+Douala, Cameroon · Open to international opportunities
 
-[Site IroKoSys](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Projets IA](https://huggingface.co/francktitus237) · [Me contacter](mailto:tchoutafranck6@gmail.com)
+[🇫🇷 Version française](README.fr.md) · [IroKoSys](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Hugging Face](https://huggingface.co/francktitus237) · [Contact](mailto:tchoutafranck6@gmail.com)
 
 </div>
 
 ---
 
-## À propos
+## About
 
-Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et mobile. Je transforme des besoins métier en produits numériques : applications, API, outils d’automatisation et services prêts à être déployés.
+I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile developer. I turn business needs into digital products: applications, APIs, automation tools, and production-ready services.
 
 ## Expertise
 
-| **Web et mobile** | **API et services** | **Données et déploiement** |
+| **Web & mobile** | **APIs & services** | **Data & delivery** |
 |:--|:--|:--|
-| React · React Native · Expo · Flutter · Kotlin · TypeScript | Python · Django · FastAPI · NestJS · Celery | Apprentissage automatique · traitement du langage · Docker · Linux · PostgreSQL · Redis |
+| React · React Native · Expo · Flutter · Kotlin · TypeScript | Python · Django · FastAPI · NestJS · Celery | Machine learning · NLP · Docker · Linux · PostgreSQL · Redis |
 
-## Projets sélectionnés
+## Selected projects
 
-| Projet | Ce que je construis |
+| Project | What it does |
 |:--|:--|
-| **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Analyse de documents, classification de CV et extraction d’informations clés. |
-| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Application mobile et API de suivi des abonnements et dépenses récurrentes. |
-| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Boutique en ligne et espace d’administration pour des équipements Starlink et informatiques. |
-| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | API de taux de change avec données de marché, abonnements et clés d’accès. |
+| **[CV Analyzer](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Document analysis demo for CV classification and key-information extraction. |
+| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Mobile app and API for recurring subscriptions and expense tracking. |
+| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Online store and admin dashboard for Starlink and IT equipment. |
+| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | Exchange-rate API with market data, subscriptions, and API keys. |
 
-## Réalisations en équipe
+## Team projects
 
 ### WIB-New · SENDBID
 
-- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — plateforme financière mobile et web. Contributions visibles aux parcours de transfert, à l’interface PayBID, aux rôles et aux traductions. [Voir les contributions](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
-- **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — service web et mobile de réservation de véhicules avec chauffeur.
-- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — service de stockage de fichiers pour applications.
+- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — mobile and web financial platform. Visible contributions include transfer flows, PayBID interface, roles, and multilingual support. [View my commits](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
+- **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — web and mobile booking platform for chauffeur-driven vehicles.
+- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — file-storage service for applications.
 
 ### World-International-Business
 
-- **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** — traitement du langage pour rapprocher des profils de candidats et des offres d’emploi.
-- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service d’envoi de codes de vérification et de courriels transactionnels.
+- **[Semantic candidate matching](https://github.com/World-International-Business/Api_celery_fastapi)** — NLP service matching candidate profiles with job offers.
+- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service for verification codes and transactional email.
 
-### Mes organisations
+### Organizations
 
-[**Soma-ERP**](https://github.com/Soma-ERP) · [**IroKoSys**](https://github.com/IroKoSys) · [**World-International-Business**](https://github.com/World-International-Business) · [**WIB-New (SENDBID)**](https://github.com/WIB-New)
+[Soma-ERP](https://github.com/Soma-ERP) · [IroKoSys](https://github.com/IroKoSys) · [World-International-Business](https://github.com/World-International-Business) · [WIB-New (SENDBID)](https://github.com/WIB-New)
 
-> Les projets d’organisation sont des réalisations collectives. Certains projets privés peuvent être présentés sur demande.
+*Organization projects are collaborative work. Some private projects can be discussed on request.*
 
-## Repères GitHub
+## GitHub at a glance
 
 <div align="center">
-  <img src="./assets/github-statistiques.svg" alt="Infographie : 34 dépôts consultés, dont 20 publics et 14 privés ; participation à quatre organisations, neuf dépôts d’organisation visibles dans deux organisations." width="100%">
+  <img src="./assets/github-stats-en.svg" alt="GitHub overview: 34 repositories reviewed, 20 public and 14 personal private; member of four organizations, with nine organization repositories visible across two organizations." width="100%">
 </div>
 
-| Dépôts consultés | Publics | Privés personnels | Organisations | Dépôts d’organisation visibles |
+| Repositories reviewed | Public | Personal private | Organizations | Organization repositories visible |
 |:--:|:--:|:--:|:--:|:--:|
 | **34** | **20** | **14** | **4** | **9** |
 
-*Les neuf dépôts d’organisation visibles proviennent de deux organisations. Ces chiffres décrivent l’accès disponible lors de la vérification, pas l’ensemble des projets auxquels je contribue.*
+*Nine organization repositories were visible across two organizations. These figures reflect repository access during this review, not every project I contribute to.*
 
 ---
 
 <div align="center">
 
-**Vous avez un projet web, mobile ou IA ?**
+**Have a web, mobile, or AI project in mind?**
 
-[irokosys.com](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Écrivez-moi](mailto:tchoutafranck6@gmail.com)
+[IroKoSys](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Get in touch](mailto:tchoutafranck6@gmail.com)
 
 </div>
