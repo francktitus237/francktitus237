@@ -2,14 +2,15 @@
 
 # 👋 Bonjour, je suis **Franck TCHOUTA**
 
-### Full-Stack Mobile & Web Developer | Master’s Student in Artificial Intelligence & Big Data
+### Co-founder at IroKoSys | Full-Stack Web & Mobile Developer
 
-**Je conçois des produits numériques fiables, scalables et orientés impact — du mobile au backend, jusqu’aux pipelines Data & IA.**
+**Je conçois des produits web et mobiles, du frontend au backend, avec un intérêt pour le DevOps, l’IA et l’automatisation.**
 
 📍 Douala, Cameroun · 🌍 Disponible pour des opportunités internationales
 
 <p>
   <a href="mailto:tchoutafranck6@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://irokosys.com"><img src="https://img.shields.io/badge/IroKoSys-Site%20officiel-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site officiel IroKoSys"></a>
   <a href="https://github.com/francktitus237"><img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/franck-tchouta/"><img src="https://img.shields.io/badge/LinkedIn-Profil%20professionnel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
@@ -20,17 +21,17 @@
 
 ## 👨‍💻 Profil professionnel
 
-Je suis **Franck TCHOUTA**, développeur Full-Stack spécialisé dans la création d’applications mobiles, d’interfaces web modernes et d’architectures backend robustes.
+Je suis **Franck TCHOUTA**, cofondateur d’[IroKoSys](https://irokosys.com) et développeur Full-Stack. Je construis des applications web et mobiles et des backends adaptés aux besoins des produits.
 
-Actuellement étudiant en **Master Artificial Intelligence & Big Data**, je m’intéresse particulièrement à la conception de systèmes distribués, au traitement intelligent des données et au développement de solutions prêtes pour la production.
+Je travaille notamment avec **React.js, Kotlin, Flutter, React Native et Expo** côté frontend/mobile, ainsi qu’avec **Python, Django et NestJS** côté backend. Je m’intéresse aussi au **DevOps, au Machine Learning et à l’automatisation par l’IA**.
 
 ### Ce que je peux apporter à une équipe
 
-- ✅ Développer des **applications mobiles Flutter** fluides, maintenables et orientées utilisateur.
-- ✅ Concevoir des **APIs REST sécurisées et documentées** avec Django, Django REST Framework et FastAPI.
+- ✅ Développer des **interfaces web et applications mobiles** avec React, Flutter, Kotlin, React Native et Expo.
+- ✅ Concevoir des **APIs et backends** avec Python, Django, Django REST Framework, FastAPI et NestJS.
 - ✅ Mettre en place des architectures asynchrones avec **Celery, Redis et des workers distribués**.
 - ✅ Conteneuriser et déployer des applications avec **Docker, Docker Compose, Nginx et Dokploy**.
-- ✅ Explorer des problématiques de **Machine Learning, Sentiment Analysis et Big Data**.
+- ✅ Explorer le **Machine Learning** et l’**automatisation de processus par l’IA**.
 - ✅ Transformer une idée métier en solution technique claire, évolutive et mesurable.
 
 > **Ma philosophie :** construire des logiciels simples à utiliser, solides techniquement et capables d’évoluer avec les besoins du produit.
@@ -48,6 +49,8 @@ Actuellement étudiant en **Master Artificial Intelligence & Big Data**, je m’
   <img src="https://img.shields.io/badge/Clean%20Architecture-111827?style=for-the-badge&logo=codementor&logoColor=white" alt="Clean Architecture">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
@@ -64,6 +67,7 @@ Actuellement étudiant en **Master Artificial Intelligence & Big Data**, je m’
   <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery">
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
 </p>
 
 ### 📊 Big Data, Data Engineering & Artificial Intelligence
@@ -111,35 +115,29 @@ Actuellement étudiant en **Master Artificial Intelligence & Big Data**, je m’
 
 ## 📌 Projets sélectionnés
 
+### 📱 [Abonex](https://github.com/francktitus237/Abonex)
+
+Application de gestion des abonnements et dépenses récurrentes, avec une API Django et une application mobile Flutter.
+
+`Flutter` `Django` `Django REST Framework`
+
+### 🛍️ [Pozeidon Store](https://github.com/francktitus237/pozeidon-store)
+
+Boutique e-commerce et back-office pour la vente d’équipements Starlink et informatiques au Cameroun.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS`
+
 ### 💱 [api_echange](https://github.com/francktitus237/api_echange)
 
-Plateforme backend orientée services financiers et taux de change. Le projet met en œuvre une API REST structurée avec authentification JWT, documentation API, gestion des tâches asynchrones, cache Redis, PostgreSQL et déploiement conteneurisé.
+API SaaS de taux de change avec données de marché, gestion des abonnements et clés API.
 
-`Django` `Django REST Framework` `PostgreSQL` `Redis` `Celery` `Docker` `Nginx`
+`Python` `Django` `PostgreSQL` `Redis` `Celery`
 
 ### 🧠 [predict_sentiment](https://github.com/francktitus237/predict_sentiment)
 
-Projet orienté **Sentiment Analysis** et **Machine Learning**, illustrant mon intérêt pour l’analyse de données textuelles et la construction de solutions intelligentes capables d’extraire de la valeur à partir des données.
+Projet personnel autour de la prédiction de sentiment et du Machine Learning.
 
 `Python` `Machine Learning` `Sentiment Analysis`
-
-### 🎨 [wib_challenge_frontend](https://github.com/francktitus237/wib_challenge_frontend)
-
-Projet frontend réalisé dans le cadre d’un challenge technique, avec un objectif de restitution soignée d’une interface moderne et d’une expérience utilisateur cohérente.
-
-`Frontend Development` `HTML5` `CSS3` `Responsive UI`
-
-### ⚛️ [testSeed120](https://github.com/francktitus237/testSeed120)
-
-Application web moderne construite avec React, TypeScript et Vite, enrichie par Tailwind CSS, Radix UI et une organisation adaptée au développement d’interfaces accessibles et maintenables.
-
-`React` `TypeScript` `Vite` `Tailwind CSS` `Radix UI`
-
-### 🧪 [titus](https://github.com/francktitus237/titus)
-
-Dépôt d’expérimentation et de prototypage reflétant mon parcours d’apprentissage et mon exploration progressive de différentes technologies.
-
-`Git` `Software Development` `Technical Experiments`
 
 ---
 
@@ -173,6 +171,7 @@ Je suis ouvert à des opportunités et collaborations autour de :
 
 <div align="center">
 
+<a href="https://irokosys.com"><img src="https://img.shields.io/badge/IroKoSys-Site%20officiel-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site officiel IroKoSys"></a>
 <a href="mailto:tchoutafranck6@gmail.com"><img src="https://img.shields.io/badge/Email-tchoutafranck6%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email professionnel"></a>
 <a href="https://www.linkedin.com/in/franck-tchouta/"><img src="https://img.shields.io/badge/LinkedIn-Franck%20TCHOUTA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/francktitus237"><img src="https://img.shields.io/badge/GitHub-francktitus237-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
