@@ -66,32 +66,17 @@ Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications
 
 > Les projets d’organisation sont des réalisations collectives. Les dépôts privés ne sont pas publiés sur ce profil.
 
-## Statistiques des dépôts consultables
+## Repères GitHub
 
-| Dépôts consultés | Publics | Privés personnels | Organisations auxquelles je participe | Dépôts d’organisation visibles ici |
-|:--:|:--:|:--:|:--:|:--:|
-| **34** | **20** | **14** | **4** | **9** · dans **2** organisations |
+<p>
+  <img src="https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20consult%C3%A9s-34-173B57?style=flat-square" alt="34 dépôts consultés">
+  <img src="https://img.shields.io/badge/Publics-20-2EA44F?style=flat-square" alt="20 dépôts publics">
+  <img src="https://img.shields.io/badge/Priv%C3%A9s%20personnels-14-6E7781?style=flat-square" alt="14 dépôts privés personnels">
+  <img src="https://img.shields.io/badge/Organisations-4-8250DF?style=flat-square" alt="Participation à 4 organisations">
+  <img src="https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20d%27organisation%20visibles-9-0969DA?style=flat-square" alt="9 dépôts d’organisation visibles dans cette session">
+</p>
 
-Les graphiques décrivent uniquement les dépôts accessibles lors de cette vérification ; ils ne comptent pas tous les projets auxquels je contribue. Une valeur nulle signifie qu’aucun dépôt de cette organisation n’était visible dans cette session, et non qu’elle n’a pas de projets.
-
-### Visibilité des dépôts consultés
-
-```mermaid
-pie showData
-    title Dépôts accessibles — personnels et organisations
-    "Publics" : 20
-    "Privés personnels" : 14
-```
-
-### Organisations et dépôts visibles dans cette session
-
-```mermaid
-xychart-beta
-    title "Dépôts d’organisation visibles (pas le nombre de projets réalisés)"
-    x-axis ["Soma-ERP", "IroKoSys", "World International", "WIB-New / SENDBID"]
-    y-axis "Dépôts visibles" 0 --> 6
-    bar [0, 0, 3, 6]
-```
+Ces chiffres comptent les dépôts accessibles lors de cette vérification ; les neuf dépôts d’organisation visibles proviennent de deux des quatre organisations. Ils ne représentent pas nécessairement tous les projets auxquels je contribue.
 
 ## Contact
 
