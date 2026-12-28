@@ -20,9 +20,13 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 
 ## Expertise
 
-| **Web et mobile** | **API et services** | **Données et déploiement** |
-|:--|:--|:--|
-| React · React Native · Expo · Flutter · Kotlin · TypeScript | Python · Django · FastAPI · NestJS · Celery | Apprentissage automatique · traitement du langage · Docker · Linux · PostgreSQL · Redis |
+| **Web et mobile** | **API et services** | **IA et données** | **Plateformes et déploiement** |
+|:--|:--|:--|:--|
+| React · React Native · Expo · Flutter · Kotlin · TypeScript | Python · Django · FastAPI · NestJS · Celery | Automatisation · machine learning · NLP · deep learning · big data | Databricks · Docker · Linux · PostgreSQL · Redis |
+
+## Formation
+
+Master en systèmes embarqués et intelligence artificielle.
 
 ## Projets sélectionnés
 
