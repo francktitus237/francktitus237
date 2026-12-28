@@ -54,11 +54,15 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 
 ## Repères GitHub
 
+<div align="center">
+  <img src="./assets/github-statistiques.svg" alt="Infographie : 34 dépôts consultés, dont 20 publics et 14 privés ; participation à quatre organisations, neuf dépôts d’organisation visibles dans deux organisations." width="100%">
+</div>
+
 | Dépôts consultés | Publics | Privés personnels | Organisations | Dépôts d’organisation visibles |
 |:--:|:--:|:--:|:--:|:--:|
 | **34** | **20** | **14** | **4** | **9** |
 
-*Les dépôts d’organisation visibles proviennent de deux organisations. Ces chiffres décrivent l’accès disponible lors de la vérification, pas l’ensemble des projets auxquels je contribue.*
+*Les neuf dépôts d’organisation visibles proviennent de deux organisations. Ces chiffres décrivent l’accès disponible lors de la vérification, pas l’ensemble des projets auxquels je contribue.*
 
 ---
 
