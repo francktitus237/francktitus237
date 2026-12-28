@@ -36,7 +36,7 @@ Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications
 
 | Projet | Réalisation |
 |:--|:--|
-| 📄 **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** | Démonstration d’analyse de CV : lecture de documents, classification et extraction d’informations clés. |
+| 📄 **[Analyseur de CV](https://huggingface.co/spaces/francktitus6/analyze-cv)** | Démonstration d’analyse de CV : lecture de documents, classification et extraction d’informations clés. |
 | 📱 **[Abonex](https://github.com/francktitus237/Abonex)** | Application mobile et API de suivi des abonnements, échéances et dépenses récurrentes. |
 | 🛍️ **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** | Boutique en ligne et espace d’administration pour des équipements Starlink et informatiques. |
 | 💱 **[ForexPlatform](https://github.com/francktitus237/api_echange)** | API de taux de change avec données de marché, abonnements et clés d’accès. |
@@ -60,6 +60,32 @@ Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications
 | ✉️ **[MailHub](https://github.com/World-International-Business/otp-email-service)** | Service d’envoi de codes de vérification et de courriels transactionnels. |
 
 > Les projets d’organisation sont des réalisations collectives. Les dépôts privés ne sont pas publiés sur ce profil.
+
+## Statistiques des dépôts consultables
+
+| **34** dépôts recensés | **20** publics | **14** privés | **2** organisations · **9** dépôts d’organisation |
+|:--:|:--:|:--:|:--:|
+
+Les chiffres ci-dessous correspondent aux dépôts accessibles lors de la mise à jour. Ils ne représentent pas nécessairement toutes les organisations auxquelles je participe.
+
+### Visibilité des dépôts
+
+```mermaid
+pie showData
+    title Dépôts publics et privés
+    "Publics" : 20
+    "Privés" : 14
+```
+
+### Dépôts par organisation
+
+```mermaid
+xychart-beta
+    title "Dépôts d’organisation consultables"
+    x-axis ["WIB-New", "World International Business"]
+    y-axis "Nombre de dépôts" 0 --> 6
+    bar [6, 3]
+```
 
 ## Contact
 
