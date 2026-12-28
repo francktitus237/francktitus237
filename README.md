@@ -41,6 +41,10 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 - **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — web and mobile booking platform for chauffeur-driven vehicles.
 - **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — multi-tenant file-storage service with API access controls.
 
+### IroKoSys
+
+- **[IKS Academy](https://github.com/IroKoSys/iks-backoffice-backend)** — Backend lead for the Django REST Framework API powering the Flutter app for families, students, and teachers.
+
 ### Soma-ERP
 
 - **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — school ERP interface for academic administration, teachers, attendance, student records, and finance. My visible commits include student-promotion workflows and API onboarding/module contracts. [View my commits](https://github.com/Soma-ERP/soma-education/commits/main/?author=francktitus237).
@@ -67,7 +71,7 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 |:--:|:--:|:--:|:--:|:--:|
 | **36** | **22** | **14** | **4** | **11** |
 
-*Eleven organization repositories were visible across Soma-ERP, World-International-Business, and WIB-New. IroKoSys currently shows no public repositories in this review. These counts reflect visible repositories, not every project I contribute to.*
+*Repository counts reflect repositories visible during this review and may not include every organization or private project I contribute to.*
 
 ---
 
