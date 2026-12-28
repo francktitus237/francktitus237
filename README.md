@@ -43,7 +43,7 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 
 ### Soma-ERP
 
-- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — school ERP interface for academic administration, teachers, attendance, student records, and finance. My visible commits include student promotion workflows and API onboarding/module contracts.
+- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — school ERP interface for academic administration, teachers, attendance, student records, and finance. My visible commits include student-promotion workflows and API onboarding/module contracts. [View my commits](https://github.com/Soma-ERP/soma-education/commits/main/?author=francktitus237).
 - **[SOMA Backend](https://github.com/Soma-ERP/soma-backend)** — Django REST API for the school ERP, with tenant isolation, academic records, and role-based access.
 
 ### World-International-Business

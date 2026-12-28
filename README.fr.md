@@ -28,7 +28,7 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 
 | Projet | Réalisation |
 |:--|:--|
-| **[Analyseur de CV](https://huggingface.co/spaces/francktitus6/analyze-cv)** · Hugging Face | Démonstration d’analyse de documents : classification de CV et extraction d’informations clés. |
+| **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Démonstration d’analyse de documents : classification de CV et extraction d’informations clés. |
 | **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Application mobile de gestion des abonnements et dépenses récurrentes, avec plusieurs devises, rappels, imports et intégrations fournisseurs. |
 | **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Boutique en ligne et espace d’administration, paiements mobiles et assistant produit basé sur l’IA. |
 | **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | API SaaS de taux de change avec données de marché, quotas de clés API, abonnements et paiements. |
@@ -43,7 +43,7 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 
 ### Soma-ERP
 
-- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — interface d’ERP scolaire pour la gestion pédagogique, les enseignants, les présences, les élèves et les finances. Mes commits visibles portent notamment sur la promotion des élèves et le contrat API des modules et de l’onboarding.
+- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — interface d’ERP scolaire pour la gestion pédagogique, les enseignants, les présences, les élèves et les finances. Mes commits visibles portent notamment sur la promotion des élèves et le contrat API des modules et de l’onboarding. [Voir mes contributions](https://github.com/Soma-ERP/soma-education/commits/main/?author=francktitus237).
 - **[SOMA Backend](https://github.com/Soma-ERP/soma-backend)** — API Django REST de l’ERP scolaire, avec isolation des établissements, gestion académique et accès par rôles.
 
 ### World-International-Business
