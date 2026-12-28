@@ -43,7 +43,7 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 
 ### IroKoSys
 
-- **[IKS Academy](https://github.com/IroKoSys/iks-backoffice-backend)** — Backend lead for the Django REST Framework API powering the Flutter app for families, students, and teachers.
+- **[IKS Academy](https://github.com/IroKoSys/iks-backoffice-backend)** — Backend lead for IKS Academy’s Django REST Framework platform, covering academic tracking, tutoring packs, competitions, learning resources, challenges, and messaging; it powers the Flutter app for families, students, and teachers.
 
 ### Soma-ERP
 
