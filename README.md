@@ -4,84 +4,68 @@
 
 ### Cofondateur d’IroKoSys · Développeur web et mobile
 
-**Je conçois des produits numériques utiles, de l’application mobile au service côté serveur.**
+**Des applications utiles. Des services fiables. De l’idée à la mise en production.**
 
-Douala, Cameroun · Disponible pour des collaborations
+Douala, Cameroun
 
-<p>
-  <a href="https://irokosys.com"><img src="https://img.shields.io/badge/IroKoSys-Site%20officiel-173B57?style=flat-square" alt="Site officiel d’IroKoSys"></a>
-  <a href="https://huggingface.co/francktitus237"><img src="https://img.shields.io/badge/Hugging%20Face-Projets%20en%20IA-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Mes projets en intelligence artificielle"></a>
-  <a href="https://www.linkedin.com/in/franck-tchouta/"><img src="https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=flat-square&logo=linkedin" alt="Mon profil LinkedIn"></a>
-  <a href="mailto:tchoutafranck6@gmail.com"><img src="https://img.shields.io/badge/E--mail-Me%20contacter-555555?style=flat-square&logo=gmail&logoColor=white" alt="Me contacter par e-mail"></a>
-</p>
+[Site IroKoSys](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Projets IA](https://huggingface.co/francktitus237) · [Me contacter](mailto:tchoutafranck6@gmail.com)
 
 </div>
 
 ---
 
-## Profil
+## À propos
 
-Cofondateur d’[IroKoSys](https://irokosys.com), je développe des applications web et mobiles et des solutions backend pour répondre à des besoins concrets. J’interviens sur la conception d’interfaces, les API, les bases de données, le déploiement et l’automatisation.
+Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et mobile. Je transforme des besoins métier en produits numériques : applications, API, outils d’automatisation et services prêts à être déployés.
 
-## Compétences
+## Expertise
 
-| Domaine | Technologies et pratiques |
+| **Web et mobile** | **API et services** | **Données et déploiement** |
+|:--|:--|:--|
+| React · React Native · Expo · Flutter · Kotlin · TypeScript | Python · Django · FastAPI · NestJS · Celery | Apprentissage automatique · traitement du langage · Docker · Linux · PostgreSQL · Redis |
+
+## Projets sélectionnés
+
+| Projet | Ce que je construis |
 |:--|:--|
-| **Web et mobile** | React.js, React Native, Expo, Flutter, Kotlin, TypeScript |
-| **Serveur et API** | Python, Django, FastAPI, NestJS, Celery |
-| **Données et IA** | Apprentissage automatique, traitement du langage, PySpark, Kafka |
-| **Déploiement** | Docker, Linux, Nginx, Dokploy, PostgreSQL, Redis, MongoDB |
+| **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Analyse de documents, classification de CV et extraction d’informations clés. |
+| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Application mobile et API de suivi des abonnements et dépenses récurrentes. |
+| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Boutique en ligne et espace d’administration pour des équipements Starlink et informatiques. |
+| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | API de taux de change avec données de marché, abonnements et clés d’accès. |
 
-## Projets personnels et démonstrations
-
-| Projet | Réalisation |
-|:--|:--|
-| 📄 **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** | Démonstration d’analyse de CV : lecture de documents, classification et extraction d’informations clés. |
-| 📱 **[Abonex](https://github.com/francktitus237/Abonex)** | Application mobile et API de suivi des abonnements, échéances et dépenses récurrentes. |
-| 🛍️ **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** | Boutique en ligne et espace d’administration pour des équipements Starlink et informatiques. |
-| 💱 **[ForexPlatform](https://github.com/francktitus237/api_echange)** | API de taux de change avec données de marché, abonnements et clés d’accès. |
-| 🛡️ **VigiRonde** *(projet privé)* | Application mobile et tableau de bord de suivi des rondes, des incidents et des rapports. Présentation sur demande. |
-
-## Projets réalisés en équipe
+## Réalisations en équipe
 
 ### WIB-New · SENDBID
 
-| Projet | Aperçu |
-|:--|:--|
-| 💸 **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** | Plateforme financière mobile et web. Contributions visibles : parcours de transfert, interface PayBID, gestion des rôles et traductions multilingues. [Voir mes commits](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237). |
-| 🚗 **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** | Plateforme web et mobile de réservation de véhicules avec chauffeur. |
-| 🗄️ **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** | Service de stockage de fichiers pour applications, avec gestion des accès et des espaces clients. |
+- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — plateforme financière mobile et web. Contributions visibles aux parcours de transfert, à l’interface PayBID, aux rôles et aux traductions. [Voir les contributions](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
+- **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — service web et mobile de réservation de véhicules avec chauffeur.
+- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — service de stockage de fichiers pour applications.
 
 ### World-International-Business
 
-| Projet | Aperçu |
-|:--|:--|
-| 🧠 **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** | Service de traitement du langage qui rapproche des profils de candidats et des offres d’emploi. |
-| ✉️ **[MailHub](https://github.com/World-International-Business/otp-email-service)** | Service d’envoi de codes de vérification et de courriels transactionnels. |
+- **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** — traitement du langage pour rapprocher des profils de candidats et des offres d’emploi.
+- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service d’envoi de codes de vérification et de courriels transactionnels.
 
-### Autres organisations
+### Mes organisations
 
-- **[IroKoSys](https://github.com/IroKoSys)** — cofondée et dédiée à la création de solutions numériques pour le Cameroun.
-- **[Soma-ERP](https://github.com/Soma-ERP)** — participation à des projets de l’organisation.
+[**Soma-ERP**](https://github.com/Soma-ERP) · [**IroKoSys**](https://github.com/IroKoSys) · [**World-International-Business**](https://github.com/World-International-Business) · [**WIB-New (SENDBID)**](https://github.com/WIB-New)
 
-> Les projets d’organisation sont des réalisations collectives. Les dépôts privés ne sont pas publiés sur ce profil.
+> Les projets d’organisation sont des réalisations collectives. Certains projets privés peuvent être présentés sur demande.
 
 ## Repères GitHub
 
-<p>
-  <img src="https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20consult%C3%A9s-34-173B57?style=flat-square" alt="34 dépôts consultés">
-  <img src="https://img.shields.io/badge/Publics-20-2EA44F?style=flat-square" alt="20 dépôts publics">
-  <img src="https://img.shields.io/badge/Priv%C3%A9s%20personnels-14-6E7781?style=flat-square" alt="14 dépôts privés personnels">
-  <img src="https://img.shields.io/badge/Organisations-4-8250DF?style=flat-square" alt="Participation à 4 organisations">
-  <img src="https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20d%27organisation%20visibles-9-0969DA?style=flat-square" alt="9 dépôts d’organisation visibles dans cette session">
-</p>
+| Dépôts consultés | Publics | Privés personnels | Organisations | Dépôts d’organisation visibles |
+|:--:|:--:|:--:|:--:|:--:|
+| **34** | **20** | **14** | **4** | **9** |
 
-Ces chiffres comptent les dépôts accessibles lors de cette vérification ; les neuf dépôts d’organisation visibles proviennent de deux des quatre organisations. Ils ne représentent pas nécessairement tous les projets auxquels je contribue.
+*Les dépôts d’organisation visibles proviennent de deux organisations. Ces chiffres décrivent l’accès disponible lors de la vérification, pas l’ensemble des projets auxquels je contribue.*
 
-## Contact
+---
 
-Pour discuter d’un produit web ou mobile, d’une API ou d’un projet en intelligence artificielle :
+<div align="center">
 
-- **IroKoSys :** [irokosys.com](https://irokosys.com)
-- **LinkedIn :** [Franck TCHOUTA](https://www.linkedin.com/in/franck-tchouta/)
-- **E-mail :** [tchoutafranck6@gmail.com](mailto:tchoutafranck6@gmail.com)
+**Vous avez un projet web, mobile ou IA ?**
+
+[irokosys.com](https://irokosys.com) · [LinkedIn](https://www.linkedin.com/in/franck-tchouta/) · [Écrivez-moi](mailto:tchoutafranck6@gmail.com)
+
+</div>
