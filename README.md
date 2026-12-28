@@ -29,22 +29,27 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 | Project | What it does |
 |:--|:--|
 | **[CV Analyzer](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Document analysis demo for CV classification and key-information extraction. |
-| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Mobile app and API for recurring subscriptions and expense tracking. |
-| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Online store and admin dashboard for Starlink and IT equipment. |
-| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | Exchange-rate API with market data, subscriptions, and API keys. |
+| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Mobile subscription and recurring-expense manager with multi-currency support, reminders, imports, and provider integrations. |
+| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | E-commerce and admin platform with mobile-money payments and an AI product assistant. |
+| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | Exchange-rate SaaS API with market data, API-key quotas, subscriptions, and payment integrations. |
 
 ## Team projects
 
 ### WIB-New · SENDBID
 
-- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — mobile and web financial platform. Visible contributions include transfer flows, PayBID interface, roles, and multilingual support. [View my commits](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
+- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — mobile and web financial platform. Verified contributions include transfer flows, PayBID interface, roles, and multilingual support. [View my commits](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
 - **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — web and mobile booking platform for chauffeur-driven vehicles.
-- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — file-storage service for applications.
+- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — multi-tenant file-storage service with API access controls.
+
+### Soma-ERP
+
+- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — school ERP interface for academic administration, teachers, attendance, student records, and finance. My visible commits include student promotion workflows and API onboarding/module contracts.
+- **[SOMA Backend](https://github.com/Soma-ERP/soma-backend)** — Django REST API for the school ERP, with tenant isolation, academic records, and role-based access.
 
 ### World-International-Business
 
-- **[Semantic candidate matching](https://github.com/World-International-Business/Api_celery_fastapi)** — NLP service matching candidate profiles with job offers.
-- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service for verification codes and transactional email.
+- **[Semantic candidate matching](https://github.com/World-International-Business/Api_celery_fastapi)** — NLP service matching candidate profiles with job offers using semantic similarity.
+- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — multi-tenant service for verification codes and transactional email.
 
 ### Organizations
 
@@ -55,14 +60,14 @@ I’m a co-founder of [IroKoSys](https://irokosys.com) and a web and mobile deve
 ## GitHub at a glance
 
 <div align="center">
-  <img src="./assets/github-stats-en.svg" alt="GitHub overview: 34 repositories reviewed, 20 public and 14 personal private; member of four organizations, with nine organization repositories visible across two organizations." width="100%">
+  <img src="./assets/github-stats-en.svg" alt="GitHub overview: 36 repositories reviewed, 22 public and 14 personal private; member of four organizations, with 11 organization repositories visible across three organizations." width="100%">
 </div>
 
 | Repositories reviewed | Public | Personal private | Organizations | Organization repositories visible |
 |:--:|:--:|:--:|:--:|:--:|
-| **34** | **20** | **14** | **4** | **9** |
+| **36** | **22** | **14** | **4** | **11** |
 
-*Nine organization repositories were visible across two organizations. These figures reflect repository access during this review, not every project I contribute to.*
+*Eleven organization repositories were visible across Soma-ERP, World-International-Business, and WIB-New. IroKoSys currently shows no public repositories in this review. These counts reflect visible repositories, not every project I contribute to.*
 
 ---
 

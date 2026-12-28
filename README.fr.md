@@ -28,23 +28,28 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 
 | Projet | Réalisation |
 |:--|:--|
-| **[Analyseur de CV](https://huggingface.co/spaces/francktitus237/analyze-cv)** · Hugging Face | Démonstration d’analyse de documents : classification de CV et extraction d’informations clés. |
-| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Application mobile et API de suivi des abonnements et dépenses récurrentes. |
-| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Boutique en ligne et espace d’administration pour des équipements Starlink et informatiques. |
-| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | API de taux de change avec données de marché, abonnements et clés d’accès. |
+| **[Analyseur de CV](https://huggingface.co/spaces/francktitus6/analyze-cv)** · Hugging Face | Démonstration d’analyse de documents : classification de CV et extraction d’informations clés. |
+| **[Abonex](https://github.com/francktitus237/Abonex)** · Flutter + Django | Application mobile de gestion des abonnements et dépenses récurrentes, avec plusieurs devises, rappels, imports et intégrations fournisseurs. |
+| **[Pozeidon Store](https://github.com/francktitus237/pozeidon-store)** · Next.js | Boutique en ligne et espace d’administration, paiements mobiles et assistant produit basé sur l’IA. |
+| **[ForexPlatform](https://github.com/francktitus237/api_echange)** · Django | API SaaS de taux de change avec données de marché, quotas de clés API, abonnements et paiements. |
 
 ## Projets réalisés en équipe
 
 ### WIB-New · SENDBID
 
-- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — plateforme financière mobile et web. Contributions visibles aux parcours de transfert, à l’interface PayBID, aux rôles et aux traductions. [Voir mes contributions](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
+- **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** — plateforme financière mobile et web. Contributions vérifiables aux parcours de transfert, à l’interface PayBID, aux rôles et aux traductions. [Voir mes contributions](https://github.com/WIB-New/sendbid-v04/commits/main/?author=francktitus237).
 - **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** — plateforme web et mobile de réservation de véhicules avec chauffeur.
-- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — service de stockage de fichiers pour applications.
+- **[StorageHub](https://github.com/WIB-New/SAAS-SENDBID)** — service de stockage de fichiers multi-tenant avec contrôle des accès API.
+
+### Soma-ERP
+
+- **[SOMA Éducation](https://github.com/Soma-ERP/soma-education)** — interface d’ERP scolaire pour la gestion pédagogique, les enseignants, les présences, les élèves et les finances. Mes commits visibles portent notamment sur la promotion des élèves et le contrat API des modules et de l’onboarding.
+- **[SOMA Backend](https://github.com/Soma-ERP/soma-backend)** — API Django REST de l’ERP scolaire, avec isolation des établissements, gestion académique et accès par rôles.
 
 ### World-International-Business
 
-- **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** — service de traitement du langage pour rapprocher des profils de candidats et des offres d’emploi.
-- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service d’envoi de codes de vérification et de courriels transactionnels.
+- **[Rapprochement sémantique de profils](https://github.com/World-International-Business/Api_celery_fastapi)** — service de traitement du langage qui rapproche des profils de candidats et des offres d’emploi.
+- **[MailHub](https://github.com/World-International-Business/otp-email-service)** — service multi-tenant d’envoi de codes de vérification et de courriels transactionnels.
 
 ### Mes organisations
 
@@ -55,14 +60,14 @@ Je suis cofondateur d’[IroKoSys](https://irokosys.com) et développeur web et 
 ## Repères GitHub
 
 <div align="center">
-  <img src="./assets/github-statistiques.svg" alt="Aperçu GitHub : 34 dépôts consultés, dont 20 publics et 14 privés personnels ; participation à quatre organisations, neuf dépôts d’organisation visibles dans deux organisations." width="100%">
+  <img src="./assets/github-statistiques.svg" alt="Aperçu GitHub : 36 dépôts consultés, dont 22 publics et 14 privés personnels ; participation à quatre organisations, onze dépôts d’organisation visibles dans trois organisations." width="100%">
 </div>
 
 | Dépôts consultés | Publics | Privés personnels | Organisations | Dépôts d’organisation visibles |
 |:--:|:--:|:--:|:--:|:--:|
-| **34** | **20** | **14** | **4** | **9** |
+| **36** | **22** | **14** | **4** | **11** |
 
-*Les neuf dépôts d’organisation visibles proviennent de deux organisations. Ces chiffres décrivent l’accès disponible lors de la vérification, pas l’ensemble des projets auxquels je contribue.*
+*Onze dépôts d’organisation sont visibles chez Soma-ERP, World-International-Business et WIB-New. Aucun dépôt public n’a été trouvé chez IroKoSys pendant cette vérification. Ces chiffres décrivent les dépôts visibles, pas l’ensemble des projets auxquels je contribue.*
 
 ---
 

@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
   <title id="title">Repères GitHub de Franck TCHOUTA</title>
-  <desc id="desc">34 dépôts consultés : 20 publics et 14 privés personnels. Participation à quatre organisations et neuf dépôts d’organisation visibles dans deux organisations.</desc>
+  <desc id="desc">36 dépôts consultés : 22 publics et 14 privés personnels. Participation à quatre organisations et onze dépôts d’organisation visibles dans trois organisations.</desc>
   <rect x="1" y="1" width="998" height="268" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
   <text x="30" y="38" fill="#8b949e" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">REPÈRES GITHUB</text>
   <line x1="500" y1="55" x2="500" y2="240" stroke="#30363d" stroke-width="1"/>
   <circle cx="145" cy="155" r="58" fill="none" stroke="#30363d" stroke-width="15"/>
-  <circle cx="145" cy="155" r="58" fill="none" stroke="#3fb950" stroke-width="15" stroke-dasharray="214 150" transform="rotate(-90 145 155)" stroke-linecap="round"/>
-  <circle cx="145" cy="155" r="58" fill="none" stroke="#a371f7" stroke-width="15" stroke-dasharray="145 219" stroke-dashoffset="-214" transform="rotate(-90 145 155)" stroke-linecap="round"/>
-  <text x="145" y="151" text-anchor="middle" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="30" font-weight="700">34</text>
+  <circle cx="145" cy="155" r="58" fill="none" stroke="#3fb950" stroke-width="15" stroke-dasharray="222 142" transform="rotate(-90 145 155)" stroke-linecap="round"/>
+  <circle cx="145" cy="155" r="58" fill="none" stroke="#a371f7" stroke-width="15" stroke-dasharray="142 222" stroke-dashoffset="-222" transform="rotate(-90 145 155)" stroke-linecap="round"/>
+  <text x="145" y="151" text-anchor="middle" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="30" font-weight="700">36</text>
   <text x="145" y="173" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">dépôts</text>
-  <text x="235" y="119" fill="#3fb950" font-family="Arial, sans-serif" font-size="23" font-weight="700">20</text>
+  <text x="235" y="119" fill="#3fb950" font-family="Arial, sans-serif" font-size="23" font-weight="700">22</text>
   <text x="274" y="119" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="15">publics</text>
   <text x="235" y="158" fill="#a371f7" font-family="Arial, sans-serif" font-size="23" font-weight="700">14</text>
   <text x="274" y="158" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="15">privés personnels</text>
   <text x="235" y="196" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">dépôts consultés</text>
-  <text x="535" y="82" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="18" font-weight="700">Travail en équipe</text>
+  <text x="535" y="82" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="18" font-weight="700">Projets en équipe</text>
   <circle cx="565" cy="135" r="23" fill="#1f3a5f" stroke="#58a6ff" stroke-width="2"/>
   <circle cx="625" cy="135" r="23" fill="#243b2c" stroke="#3fb950" stroke-width="2"/>
   <circle cx="685" cy="135" r="23" fill="#382c54" stroke="#a371f7" stroke-width="2"/>
@@ -25,7 +25,7 @@
   <text x="745" y="140" text-anchor="middle" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="13" font-weight="700">S</text>
   <text x="800" y="131" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="27" font-weight="700">4</text>
   <text x="827" y="131" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="14">organisations</text>
-  <text x="535" y="196" fill="#58a6ff" font-family="Arial, sans-serif" font-size="21" font-weight="700">9</text>
-  <text x="558" y="196" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">dépôts d’organisation visibles ici</text>
-  <text x="535" y="222" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">répartis dans 2 organisations accessibles</text>
+  <text x="535" y="196" fill="#58a6ff" font-family="Arial, sans-serif" font-size="21" font-weight="700">11</text>
+  <text x="565" y="196" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">dépôts d’organisation visibles</text>
+  <text x="535" y="222" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">dans 3 des 4 organisations</text>
 </svg>
