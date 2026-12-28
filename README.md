@@ -122,7 +122,15 @@ Mon travail couvre le développement d’interfaces avec **React.js**, **Kotlin*
 | 💱 **[API ForexPlatform](https://github.com/francktitus237/api_echange)** | API de taux de change avec données de marché, gestion des abonnements et clés d’accès. |
 | 🛡️ **VigiRonde** *(projet privé)* | Application mobile et tableau de bord pour organiser des rondes, suivre des incidents et produire des rapports ; aperçu sur demande. |
 
-> Le code source des dépôts privés reste inaccessible au public ; certains projets peuvent être présentés sur demande.
+### Projets réalisés en équipe
+
+| Projet | Description et contribution |
+|:--|:--|
+| 💸 **[SendBID / PayBID V4](https://github.com/WIB-New/sendbid-v04)** | Plateforme financière mobile et web. Contributions visibles : amélioration des parcours de transfert, interface PayBID, gestion des rôles et traduction de l’application en plusieurs langues. |
+| 🧠 **[Moteur de rapprochement de profils](https://github.com/World-International-Business/Api_celery_fastapi)** | Projet de traitement du langage pour rapprocher des profils de candidats et des offres, avec tâches asynchrones et recherche sémantique. |
+| 🚗 **[AutoLink Pro](https://github.com/WIB-New/autolink-pro)** | Plateforme web et mobile de réservation de véhicules avec chauffeur, API et application Expo. |
+
+> Les projets d’organisation sont des réalisations collectives ; le code source des dépôts privés n’est pas présenté ici.
 
 ---
 
